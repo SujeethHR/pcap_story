@@ -1,0 +1,23 @@
+from setuptools import setup, find_packages
+
+with open("requirements.txt") as f:
+    requirements = f.read().splitlines()
+
+
+setup(
+    name = "PCAP Storyteller",
+    version = "0.1",
+    author = "sujeeth",
+
+    #1. Logic to find all thye code folders
+    packages=find_packages(),
+
+    #2. Logic to read from requirements.txt
+    install_requires=requirements,
+
+    #3. CRITICAL: This ensures HTML and CSS files are included in the install!
+    include_package_data=True,
+
+    #4. Added for educational value: explains what this file does
+    description="A modern network forensics tool designed for education"
+)

@@ -1,0 +1,22 @@
+# Web Framework - handles the server, routing and serving html/api endpoints
+flask 
+
+#Network analysis - The core engine for reading and dissecting PCAP files
+scapy
+scapy-http
+
+#Report generation - Converts forensic findings into downloadable documents
+reportlab   #generating pdf reports
+python-docx     #generating microsoft word reports
+
+#External services & Geolocation - Used for IP tracking and API communication
+requests    #making http requests to GeoIP apis
+geoip2      #for local MaxMind Database lookups
+maxminddb   #Dependency for geoip2 to read .mmdb files
+
+#Visualization - Mapping and data plotting
+chart-studio #for generating interactive geographical maps
+folium #for advanced data visualization
+
+#Utilities
+setuptools  # FOr package management and installation
